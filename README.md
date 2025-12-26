@@ -1,16 +1,85 @@
-# React + Vite
+# 🛍️ BlueBrisk – Modern Fashion eCommerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BlueBrisk is a modern and responsive fashion eCommerce frontend built with **React** and **Tailwind CSS**.  
+It showcases stylish clothing collections for **Men, Women, and Kids**, focusing on clean UI, smooth user experience, and scalable component architecture.
 
-Currently, two official plugins are available:
+This project is built as a **frontend portfolio project** and demonstrates real-world eCommerce layouts and interactions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🔗 Links
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌐 **Live Demo:** https://bluebrisk.vercel.app/
+- 📦 **Source Code:** https://github.com/AfsarWebDev/bluebrisk
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 👕 Fashion collections for Men, Women & Kids
+- 🔍 Product search and category filtering
+- ↕️ Price sorting (Low → High / High → Low)
+- 🛒 Modern product cards with hover interactions
+- 🎯 Hero section with call-to-action
+- 📱 Fully responsive design (Mobile, Tablet, Desktop)
+- 🎨 Clean typography using **Outfit** & **Prata**
+- ♻️ Reusable components
+- 🌐 Routing with React Router
+- ⚡ Fast development using Vite
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React (Vite)
+- **Styling:** Tailwind CSS
+- **Routing:** React Router DOM
+- **State Management:** React Context API
+- **Fonts:** Google Fonts (Outfit, Prata)
+
+---
+
+## 📂 Folder Structure
+
+src/
+│── assets/
+│── components/
+│── context/
+│── pages/
+│── App.jsx
+│── main.jsx
+│── index.css
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
+git clone https://github.com/AfsarWebDev/bluebrisk.git
+
+### 2️⃣ Go to project folder
+cd bluebrisk
+
+### 3️⃣ Install dependencies
+npm install
+
+### 4️⃣ Start dev server
+npm run dev
+
+## 🎨 UI & UX Highlights
+- Clean modern eCommerce layout
+- Smooth hover animations
+- Mobile-first responsive design
+
+## 🔮 Future Enhancements
+- Shopping cart & checkout
+- Authentication
+- Payment integration
+
+## 👨‍💻 Author
+Afsar Ali (Digital Afsar)  
+Frontend Developer
+
+- GitHub: https://github.com/AfsarWebDev
+- LinkedIn: https://www.linkedin.com/in/digitalafsar/
+
+
+## 📄 License
+This project is licensed under the MIT License.
