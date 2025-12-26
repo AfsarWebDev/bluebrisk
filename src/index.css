@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Prata&family=Outfit:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* Body font */
+body {
+  font-family: 'Outfit', sans-serif;
+  color: #1f2937;
+}
+
+/* Headings */
+.prata-regular {
+  font-family: 'Prata', serif !important;
+  font-weight: 400;
+}
+
+/* Active nav underline */
+a.active hr {
+  display: block;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  a.active {
+    background-color: black;
+    color: white;
+  }
+}
